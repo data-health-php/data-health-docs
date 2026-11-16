@@ -160,6 +160,8 @@ Keep the query consistent between runs. Materially changing its filters while re
 
 Cursor batching is especially useful when local models must be compared with a remote system and checking every model at once would exceed a request quota.
 
+For a focused version using an application-owned billing service, see the [external reconciliation example](/data-health-docs/start-here/what-you-can-check/#external-reconciliation-subscription-differs-from-the-billing-provider).
+
 The following finding checks a small batch of local subscriptions against a billing API:
 
 ```php

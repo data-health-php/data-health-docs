@@ -267,6 +267,7 @@ If the same order becomes inconsistent later, detection reactivates its existing
 
 You now have a complete finding that can be detected, verified, and resolved. Continue with:
 
+- [What You Can Check](/data-health-docs/start-here/what-you-can-check/) for seven more checks covering relationships, totals, duplicates, tenant boundaries, time, external systems, and required documents;
 - [Findings and Records](/data-health-docs/core-concepts/findings-and-records/) for a deeper explanation of identity, context, and statuses;
 - [Detecting Problems](/data-health-docs/guides/detecting-problems/) for detection patterns and testing guidance;
 - [Scheduling and Queues](/data-health-docs/guides/scheduling-and-queues/) to run detection automatically; or

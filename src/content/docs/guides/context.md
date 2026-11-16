@@ -40,6 +40,8 @@ MissingRequiredDocument::found($customer, [
 
 The two context values create separate finding records that can be reviewed and resolved independently.
 
+The [missing required documents example](/data-health-docs/start-here/what-you-can-check/#several-problems-on-one-model-missing-required-documents) shows a detector that reports one occurrence per missing document type.
+
 Context can also retain a stable reference needed to explain or act on an occurrence, such as a conflicting record ID, an external object ID, or a rule code.
 
 ## Pass and persist context

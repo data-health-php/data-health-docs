@@ -59,6 +59,8 @@ Implement detection when Data Health can search for every current occurrence of 
 - results returned by another service; and
 - rules that require inspecting several fields or records together.
 
+See [What You Can Check](/data-health-docs/start-here/what-you-can-check/) for a complete finding class and focused detection code for each of these patterns.
+
 Detection is optional. If application code already knows exactly when a problem occurs, it can report the finding directly:
 
 ```php

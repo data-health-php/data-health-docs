@@ -24,6 +24,7 @@ export default defineConfig({
 						{ label: 'Introduction', slug: 'index' },
 						{ label: 'Installation', slug: 'start-here/installation' },
 						{ label: 'Quick Start', slug: 'start-here/quick-start' },
+						{ label: 'What You Can Check', slug: 'start-here/what-you-can-check' },
 					],
 				},
 				{
