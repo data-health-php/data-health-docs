@@ -39,6 +39,7 @@ export default defineConfig({
 					items: [
 						{ label: 'Detecting Problems', slug: 'guides/detecting-problems' },
 						{ label: 'Context', slug: 'guides/context' },
+						{ label: 'Explaining Findings', slug: 'guides/explaining-findings' },
 						{ label: 'Verifying Findings', slug: 'guides/verifying-findings' },
 						{ label: 'Resolving Findings', slug: 'guides/resolving-findings' },
 						{ label: 'Metadata and Worklists', slug: 'guides/metadata-and-worklists' },
@@ -52,6 +53,7 @@ export default defineConfig({
 						{ label: 'Finding Generator', slug: 'guides/generating-finding-classes' },
 						{ label: 'Detection', slug: 'cli/detect' },
 						{ label: 'Record Browser', slug: 'cli/records' },
+						{ label: 'Explanation', slug: 'cli/explain' },
 						{ label: 'Verification', slug: 'cli/verify' },
 						{ label: 'Resolution', slug: 'cli/resolve' },
 						{ label: 'Automation and Exit Codes', slug: 'cli/automation' },
@@ -75,6 +77,10 @@ export default defineConfig({
 						{ label: 'Standalone Components', slug: 'filament/standalone-components' },
 						{ label: 'Configuration and Model Links', slug: 'filament/configuration-and-model-links' },
 					],
+				},
+				{
+					label: 'MCP Integration',
+					items: [{ label: 'Setup and Tools', slug: 'mcp/overview' }],
 				},
 				{
 					label: 'Reference',

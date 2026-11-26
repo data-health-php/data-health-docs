@@ -15,6 +15,19 @@ Open a record for its description, first and last detection times, and copyable 
 
 The Model column links to the affected record when a destination can be resolved. Configure destinations in [Configuration and Model Links](/data-health-docs/filament/configuration-and-model-links/).
 
+## Current explanation
+
+The detail page displays optional `CanExplain` facts: expected state, observed
+values, whether the problem still applies, and observation time. Values are escaped
+as text. A missing or failed explanation displays an unavailable message; failures
+are logged. Viewing these facts changes neither business data nor finding status.
+See [Explaining Findings](/data-health-docs/guides/explaining-findings/).
+
+
+Findings implementing `CanExplain` also provide an **Explain** row action, including
+in standalone Livewire tables. Opening the modal reads current facts without
+running verification or resolution.
+
 ## Record actions
 
 | Action | Available when | Effect |

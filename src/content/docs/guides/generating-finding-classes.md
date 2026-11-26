@@ -101,6 +101,7 @@ Use `--detect` to request detection explicitly when it is absent from the config
 | Option | Interface | Generated method |
 | --- | --- | --- |
 | `--detect` | `DataHealth\Contracts\CanDetect` | `public static function detect(): null` with an unfinished-method exception. |
+| `--explain` | `DataHealth\Contracts\CanExplain` | `public function explain(): array` with an unfinished-method exception. |
 | `--verify` | `DataHealth\Contracts\CanVerify` | `public function verify(): bool` with an unfinished-method exception. |
 | `--resolve` | `DataHealth\Contracts\CanResolve` | `public function resolve(): bool` with an unfinished-method exception. |
 

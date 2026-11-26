@@ -54,6 +54,7 @@ Async progress counts dispatch attempts by finding class. Worker failures follow
 | --- | --- | --- |
 | `health:detect` | `0` when no detection/dispatch fails, including empty selections and skipped unique jobs. | `1` for invalid selectors/options, detection failures, or dispatch failures. |
 | `health:records` | `0` for a printed page, empty results, or a browser closed without failed actions. | `1` for invalid input, database errors, or any failed record action. |
+| `health:explain ID` | `0` when current facts are returned, including `still_applies: false`. | `1` for missing records, unsupported explanations, or exceptions. |
 | `health:verify ID` | `0` for a final `true`. | `1` for `false`, missing records, unsupported actions, or exceptions. |
 | `health:resolve ID` | `0` for a final `true`. | `1` for `false`, missing records, unsupported actions, or exceptions. |
 | `health:make:finding` | `0` when the file is generated. | Nonzero for invalid options, an existing file without `--force`, or file creation failure. |

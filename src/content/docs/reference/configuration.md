@@ -84,7 +84,7 @@ See [Finding Discovery](/data-health-docs/core-concepts/finding-discovery/) for 
 
 ## Generated finding interfaces
 
-`health:make:finding` includes `CanDetect` and a `detect()` placeholder by default. Set `make_finding.interfaces` to choose any combination of the three supported interfaces:
+`health:make:finding` includes `CanDetect` and a `detect()` placeholder by default. Set `make_finding.interfaces` to choose any combination of the four supported interfaces:
 
 ```php
 'make_finding' => [
@@ -92,6 +92,7 @@ See [Finding Discovery](/data-health-docs/core-concepts/finding-discovery/) for 
         \DataHealth\Contracts\CanDetect::class,
         \DataHealth\Contracts\CanVerify::class,
         \DataHealth\Contracts\CanResolve::class,
+        \DataHealth\Contracts\CanExplain::class,
     ],
 ],
 ```

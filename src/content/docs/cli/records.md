@@ -66,7 +66,7 @@ Selection is limited to the current page and resets after an action, inspection,
 
 ## Inspect details
 
-Press Enter on a row to display its record ID, finding key, model identity, status, urgency, worklist, context, and last detection time. Inspection does not modify the record or affected model.
+Press Enter on a row to display its record ID, finding key, model identity, status, urgency, worklist, context, and last detection time. Inspection also includes the class description and optional `CanExplain` facts. A failed explanation is reported separately and leaves the record inspectable. Inspection does not modify the record or affected model. Use [health:explain](/data-health-docs/cli/explain/) for direct ID execution.
 
 Stored context distinguishes occurrences when the same model has more than one record for a finding type. See [Context](/data-health-docs/guides/context/) for identity rules and [Metadata and Worklists](/data-health-docs/guides/metadata-and-worklists/) for urgency and worklist values.
 

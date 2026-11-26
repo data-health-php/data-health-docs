@@ -10,6 +10,7 @@ Use this reference when defining a finding or integrating Data Health with appli
 - [Complete finding example](#complete-finding-example)
 - [Finding base class](#finding-base-class)
 - [Attributes](#attributes)
+- [Explanation contract](#explanation-contract)
 - [Detection contract](#detection-contract)
 - [Verification contracts](#verification-contracts)
 - [Resolution contracts](#resolution-contracts)
@@ -132,6 +133,16 @@ Move existing class-level `Async` attributes onto `detect()`. Verification and r
 Changing `Urgency` or `Worklist` does not rewrite existing records; those values are copied when a record is first created. Descriptions are read from code at runtime and are not stored in the findings table.
 
 Use a globally unique, permanent `Key` if the class may be renamed or if classes in different namespaces share a basename. Changing a key makes existing records impossible to reconstruct until they are migrated to the new key.
+
+## Explanation contract
+
+Implement optional `DataHealth\Contracts\CanExplain` with `explain(): array`.
+Return `expected` (string), `actual` (a JSON-serializable map), `still_applies`
+(boolean), and `observed_at` (ISO 8601 string). Read current facts without changing
+business data or finding status; throw if the observation cannot be obtained.
+`DataHealth::explain(FindingRecord $record): array` delegates to the finding and
+throws when the contract is unsupported. No callable or handler delegation is used.
+See [Explaining Findings](/data-health-docs/guides/explaining-findings/) for a complete example.
 
 ## Detection contract
 

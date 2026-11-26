@@ -3,7 +3,7 @@ title: CLI Overview
 description: Choose the right Artisan entrypoint for generating, detecting, reviewing, and acting on Data Health findings.
 ---
 
-Data Health exposes six Artisan commands. Start with `php artisan health` for the menu, or use a direct command for the task at hand.
+Data Health exposes seven Artisan commands. Start with `php artisan health` for the menu, or use a direct command for the task at hand.
 
 ## Contents
 
@@ -21,6 +21,7 @@ All commands below run through `php artisan`.
 | `health` | Open the menu for detection and record management. | [Main Menu](/data-health-docs/cli/interactive-suite/) |
 | `health:detect [findings...]` | Detect problems for all or selected finding classes. | [Detection](/data-health-docs/cli/detect/) |
 | `health:records` | Browse records, inspect details, and run batch actions. | [Record Browser](/data-health-docs/cli/records/) |
+| `health:explain ID` | Explain current facts without changing status. | [Explanation](/data-health-docs/cli/explain/) |
 | `health:verify ID` | Verify one finding record. | [Verification](/data-health-docs/cli/verify/) |
 | `health:resolve ID` | Execute resolution for one finding record. | [Resolution](/data-health-docs/cli/resolve/) |
 | `health:make:finding NAME` | Generate a finding class and method placeholders. | [Finding Generator](/data-health-docs/guides/generating-finding-classes/) |

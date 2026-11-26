@@ -28,7 +28,7 @@ The optional Filament interface additionally requires Filament 5.
 Install Data Health with Composer:
 
 ```bash
-composer require data-health/data-health
+composer require data-health/data-health:^0.1.1
 ```
 
 Laravel package discovery registers the Data Health service provider and facade, so you do not need to add either one to your application manually.
@@ -99,7 +99,7 @@ The core package does not require a user interface. You can detect, inspect, ver
 For a ready-made management interface, install the optional Filament package:
 
 ```bash
-composer require data-health/data-health-filament
+composer require data-health/data-health-filament:^0.1
 ```
 
 It adds finding resources, actions, statistics, manual detection, and standalone Livewire components without changing the finding classes used by the core package.

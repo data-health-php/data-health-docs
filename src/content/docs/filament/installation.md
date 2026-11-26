@@ -13,7 +13,7 @@ description: Install Data Health Filament and register it with one or more Filam
 ## Install the package
 
 ```bash
-composer require data-health/data-health-filament
+composer require data-health/data-health-filament:^0.1
 ```
 
 Laravel discovers the service provider automatically. For usage without Panel Builder, continue with [Standalone Components](/data-health-docs/filament/standalone-components/).
